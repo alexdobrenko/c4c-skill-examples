@@ -62,6 +62,14 @@ What to notice: not every skill is a workflow or a personality. Some are one-tri
 
 ---
 
+## For building sites (C3 Week 3)
+
+Four skills that compose into a website-shipping workflow:
+
+[for-building-sites/](for-building-sites/) — `/one-pager`, `/deploy`, `/look-mom`, `/wrap`. Pick one. Build it. Use it. The skill is the compound move.
+
+---
+
 ## What makes a good skill
 
 - **One job.** Named clearly in the description so Claude knows when to fire it.
